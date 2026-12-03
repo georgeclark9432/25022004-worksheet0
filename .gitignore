@@ -1,0 +1,10 @@
+output/
+hello
+task1/ex1
+task1/ex2
+task1/ex3
+task1/ex4
+task1/ex5
+task1/ex6
+tictactoe/tictactoe
+*.o
